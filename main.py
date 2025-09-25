@@ -10,7 +10,7 @@ from threading import Thread
 import os
 
 # ---------- Gemini Setup ----------
-genai.configure(api_key=os.getenv("AIzaSyCOHhwHhQPojp415hs12e7lhNnubWdc7VQ"))
+genai.configure(api_key=os.getenv("API"))
 model = genai.GenerativeModel("gemini-1.5-flash")
 
 # ---------- Speaker ----------
